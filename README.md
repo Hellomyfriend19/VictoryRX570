@@ -1,5 +1,5 @@
-![GTA VI running on an AMD Radeon RX
-570](https://github.com/Hellomyfriend19/VictoryRX570/assets/gta6rx570.png)
+![logo
+570]([https://github.com/Hellomyfriend19/VictoryRX570/assets/gta6rx570.png](https://raw.githubusercontent.com/Hellomyfriend19/VictoryRX570/refs/heads/main/assets/gta6rx570.png))
 
 # VIctory --- RX 570 Compatibility Experiment
 
